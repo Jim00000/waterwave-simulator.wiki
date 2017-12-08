@@ -1,8 +1,6 @@
-# Issues Handling
+# Build issues
 
-## Build issues
-
-### ‘memcpy’ was not declared in this scope
+## ‘memcpy’ was not declared in this scope
 
 If you encounter the compilation error like that
 
