@@ -1,5 +1,3 @@
-# Known issues
-
 ## Build issues
 
 ### ‘memcpy’ was not declared in this scope
