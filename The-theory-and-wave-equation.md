@@ -22,4 +22,4 @@ where
 
 ![](https://i.imgur.com/1v4WGVU.png)
 
-Δx and Δy are 1
+and Δx and Δy are 1
